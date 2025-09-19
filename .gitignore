@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenvs
+.venv/
+venv/
+
+# Local DBs
+instance/
+*.sqlite3
+*.db
+
+# OS/editor
+.DS_Store
+*.swp
+*.swo
